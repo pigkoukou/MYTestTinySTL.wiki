@@ -1,6 +1,6 @@
 Welcome to the MYTestTinySTL wiki!
 # 目录
-* 配置器
+* [配置器](https://github.com/pigkoukou/MYTestTinySTL/wiki/allocator)
   * allocator
     * allocate
     * deallocate
