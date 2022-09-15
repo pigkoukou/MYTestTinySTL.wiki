@@ -1,0 +1,39 @@
+# 算法库
+* [基本算法](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/algobase.h)
+   * min
+   * max
+   * iter_swap
+   * copy
+   * copy_backward
+   * copy_if
+   * copy_n
+   * move
+   * move_backward
+   * equal
+   * fill
+   * fill_n
+   * lexicographical_compare
+   * mismatch
+* [数值算法](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/numeric.h)
+  * accumulate
+  * adjacent_difference
+  * inner_product
+  * iota
+  * partial_sum
+* [set算法](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/set_algo.h)
+  * set_difference
+  * set_intersection
+  * set_symmetric_difference
+  * set_union
+* [heap算法](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/heap_algo.h)
+ * make_heap
+ * pop_heap
+ * push_heap
+ * sort_heap
+* [其他算法](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/algo.h)
+ * binary_search
+ * count
+ * count_if
+ * equal_range
+ * find
+ * 等
