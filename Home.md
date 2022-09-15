@@ -28,7 +28,7 @@ Welcome to the MYTestTinySTL wiki!
   * set算法
   * heap算法
   * 其他
-* 配接器
+* [配接器](https://github.com/pigkoukou/MYTestTinySTL/wiki/adapter)
   * container adapters
     * stack
     * queue
