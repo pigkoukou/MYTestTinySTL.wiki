@@ -1,0 +1,2 @@
+# 迭代器
+iterator，连接着容器与算法，是一种泛型指针，定义在 [iterator.h](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/iterator.h) 中。每个容器都附带专属的迭代器，是一种重载了 operator*，operator->，operator++，operator-- 等操作的模板类。
