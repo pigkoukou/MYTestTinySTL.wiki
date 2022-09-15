@@ -27,5 +27,5 @@ functional
  * selectsecond
  * projectfirst
  * projectsecond
-hash_functional
+## hash_functional
 mystl::hash 函数对象用于计算元素的哈希值(在哈希表中的位置)，对一些内置型别和容器做了特化处理。
