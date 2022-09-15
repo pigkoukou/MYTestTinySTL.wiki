@@ -9,10 +9,10 @@ Welcome to the MYTestTinySTL wiki!
     * destroy
 * [迭代器](https://github.com/pigkoukou/MYTestTinySTL/wiki/iterator)
    * iterator
-* 仿函数[仿函数](https://github.com/pigkoukou/MYTestTinySTL/wiki/functional)
+* [仿函数](https://github.com/pigkoukou/MYTestTinySTL/wiki/functional)
   * functional
   * hash/_funcyional
-* 容器
+* [容器](https://github.com/pigkoukou/MYTestTinySTL/wiki/container)
   * 序列式容器
      * vector
      * list
