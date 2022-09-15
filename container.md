@@ -1,1 +1,303 @@
 # 容器
+## 以下列出主要容器以及它们主要的接口，详情请到项目中查看。
+* [vector](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/vector.h)（向量）
+  * constructor
+  * destructor
+  * operator=
+  * Iterators
+    * begin
+    * cbegin
+    * end
+    * cend
+    * rbegin
+    * crbegin
+    * rend
+    * crend
+  * Capacity
+   * empty
+   * size
+   * max_size
+   * capacity
+   * reserve
+   * shrink_to_fit
+  * Element access
+   * operator[]
+   * at
+   * front
+   * back
+   * data
+  * Modifiers
+    * assign
+    * emplace
+    * emplace_back
+    * push_back
+    * pop_back
+    * insert
+    * erase
+    * clear
+    * resize
+    * reverse
+    * swap
+* [list](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/list.h)（双向链表）
+ * constructor
+ * destructor
+ * operator=
+ * Iterators
+   * begin
+   * cbegin
+   * end
+   * cend
+   * rbegin
+   * crbegin
+   * rend
+   * crend
+ * Capacity
+   * empty
+   * size
+   * max_size
+ * Element access
+   * front
+   * back
+ * Modifiers
+  * assign
+  * push_front
+  * push_back
+  * pop_front
+  * pop_back
+  * emplace
+  * emplace_front
+  * emplace_back
+  * insert
+  * erase
+  * clear
+  * resize
+  *　swap
+*ｏperations
+splice
+remove
+remove_if
+unique
+merge
+sort
+reverse
+[deque](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/queue.h)（双端队列）
+
+constructor
+destructor
+operator=
+Iterators
+begin
+cbegin
+end
+cend
+rbegin
+crbegin
+rend
+crend
+Capacity
+empty
+size
+max_size
+resize
+shrink_to_fit
+Element access
+operator[]
+at
+front
+back
+Modifiers
+assign
+push_front
+push_back
+pop_front
+pop_back
+emplace
+emplace_front
+emplace_back
+insert
+erase
+clear
+swap
+[map/multimap](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/map.h)（映射）
+
+constructor
+operator=
+Iterators
+begin
+cbegin
+end
+cend
+rbegin
+crbegin
+rend
+crend
+Capacity
+empty
+size
+max_size
+Element access
+at
+operator[]
+Modifiers
+emplace
+emplace_hint
+insert
+erase
+clear
+swap
+Operations
+find
+count
+lower_bound
+upper_bound
+equal_range
+[set/multiset](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/set.h)（集合）
+
+constructor
+operator=
+Iterators
+begin
+cbegin
+end
+cend
+rbegin
+crbegin
+rend
+crend
+Capacity
+empty
+size
+max_size
+Modifiers
+emplace
+emplace_hint
+insert
+erase
+clear
+swap
+Operations
+find
+count
+lower_bound
+upper_bound
+equal_range
+[unordered_map/unordered_multimap](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/unordered_map.h)（无序映射）
+
+constructor
+operator=
+Iterators
+begin
+end
+cbegin
+cend
+Capacity
+empty
+size
+max_size
+Element access
+at
+operator[]
+Modifiers
+emplace
+emplace_hint
+insert
+erase
+clear
+swap
+Operations
+find
+count
+equal_range
+Buckets
+begin
+end
+cbegin
+cend
+bucket_count
+max_bucket_count
+bucket_size
+bucket
+[unordered_set/unordered_multiset](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/unordered_set.h)（无序集合）
+
+constructor
+operator=
+Iterators
+begin
+end
+cbegin
+cend
+Capacity
+size
+max_size
+empty
+Modifiers
+emplace
+emplace_hint
+insert
+erase
+clear
+swap
+Operations
+find
+count
+equal_range
+Buckets
+begin
+end
+cbegin
+cend
+bucket_count
+max_bucket_count
+bucket_size
+bucket
+[basic_string](https://github.com/pigkoukou/MYTestTinySTL/blob/main/MyTinySTL-master/MyTinySTL/basic_string.h) （字符序列）
+
+constructor
+destructor
+operator=
+Iterators
+begin
+cbegin
+end
+cend
+rbegin
+crbegin
+rend
+crend
+Capacity
+empty
+size
+length
+max_size
+capacity
+reserve
+shrink_to_fit
+Element access
+operator[]
+at
+front
+back
+data
+c_str
+Modifiers
+append
+insert
+erase
+push_back
+pop_back
+clear
+resize
+operator+=
+Operations
+compare
+substr
+replace
+reverse
+find
+rfind
+find_first_of
+find_first_not_of
+find_last_of
+find_last_not_of
+count
+swap
