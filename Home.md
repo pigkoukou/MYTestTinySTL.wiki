@@ -22,7 +22,7 @@ Welcome to the MYTestTinySTL wiki!
     * set
     * unordered_map
     * unordered_set
-* 算法
+* [算法](https://github.com/pigkoukou/MYTestTinySTL/wiki/algorithn)
   * 基本算法
   * 数值算法
   * set算法
